@@ -1,0 +1,133 @@
+{
+  "scan_metadata": {
+    "timestamp": "2025-08-08T09:11:22.165495",
+    "version": "1.0.0",
+    "total_findings": 3
+  },
+  "summary": {
+    "total_files": 16,
+    "pgp_artifacts": 3,
+    "pgp_traces": 3,
+    "errors": 0,
+    "files_per_second": 5.928743176850333,
+    "significance_breakdown": {
+      "CR\u00cdTICA": 3
+    },
+    "file_type_breakdown": {
+      "secret_key": 3
+    },
+    "algorithm_breakdown": {
+      "UNKNOWN": 3
+    }
+  },
+  "findings": [
+    {
+      "timestamp": "2025-08-08T09:11:20.638564",
+      "file_path": "/mnt/dev01/25079-ZUBA/Evidencia/Aurrena.asc",
+      "file_name": "Aurrena.asc",
+      "file_size": 7075,
+      "file_type": "secret_key",
+      "subtype": "sec",
+      "fingerprint": "973A998B8AECF9193E9D7DD75DC41E2662F35E5B",
+      "significance": "CR\u00cdTICA",
+      "properties_count": 19,
+      "properties": {
+        "key_id": "62F35E5B",
+        "long_key_id": "5DC41E2662F35E5B",
+        "algorithm": "UNKNOWN",
+        "key_size": null,
+        "curve_name": null,
+        "is_primary": true,
+        "parent_fingerprint": null,
+        "creation_date": null,
+        "expiration_date": null,
+        "is_revoked": false,
+        "is_expired": false,
+        "is_valid": true,
+        "can_sign": true,
+        "can_certify": true,
+        "can_encrypt": true,
+        "can_authenticate": false,
+        "capabilities": [
+          "S",
+          "C",
+          "E"
+        ],
+        "user_id": null,
+        "forensic_significance": "CR\u00cdTICA"
+      }
+    },
+    {
+      "timestamp": "2025-08-08T09:11:21.900582",
+      "file_path": "/mnt/dev01/25079-ZUBA/Evidencia/Ideki.asc",
+      "file_name": "Ideki.asc",
+      "file_size": 7070,
+      "file_type": "secret_key",
+      "subtype": "sec",
+      "fingerprint": "E618C14CCEB3A480A687E925ACBB4AFA5C54296C",
+      "significance": "CR\u00cdTICA",
+      "properties_count": 19,
+      "properties": {
+        "key_id": "5C54296C",
+        "long_key_id": "ACBB4AFA5C54296C",
+        "algorithm": "UNKNOWN",
+        "key_size": null,
+        "curve_name": null,
+        "is_primary": true,
+        "parent_fingerprint": null,
+        "creation_date": null,
+        "expiration_date": null,
+        "is_revoked": false,
+        "is_expired": false,
+        "is_valid": true,
+        "can_sign": true,
+        "can_certify": true,
+        "can_encrypt": true,
+        "can_authenticate": false,
+        "capabilities": [
+          "S",
+          "C",
+          "E"
+        ],
+        "user_id": null,
+        "forensic_significance": "CR\u00cdTICA"
+      }
+    },
+    {
+      "timestamp": "2025-08-08T09:11:22.067723",
+      "file_path": "/mnt/dev01/25079-ZUBA/Evidencia/BATIO BUENA/Batio.asc",
+      "file_name": "Batio.asc",
+      "file_size": 2561,
+      "file_type": "secret_key",
+      "subtype": "sec",
+      "fingerprint": "089141FDE18B052ED57A68148306BB988663BFE0",
+      "significance": "CR\u00cdTICA",
+      "properties_count": 19,
+      "properties": {
+        "key_id": "8663BFE0",
+        "long_key_id": "8306BB988663BFE0",
+        "algorithm": "UNKNOWN",
+        "key_size": null,
+        "curve_name": null,
+        "is_primary": true,
+        "parent_fingerprint": null,
+        "creation_date": null,
+        "expiration_date": null,
+        "is_revoked": false,
+        "is_expired": false,
+        "is_valid": true,
+        "can_sign": true,
+        "can_certify": true,
+        "can_encrypt": true,
+        "can_authenticate": false,
+        "capabilities": [
+          "S",
+          "C",
+          "E"
+        ],
+        "user_id": null,
+        "forensic_significance": "CR\u00cdTICA"
+      }
+    }
+  ]
+}

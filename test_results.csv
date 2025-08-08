@@ -1,0 +1,4 @@
+file_path,file_name,file_type,fingerprint
+/home/rj/dev/hansken/plugins/hansken-extraction-plugin-template-python-main/test_data/synthetic_secret.pgp,synthetic_secret.pgp,secret_key,0DC6315913620B8DEC35CFB1353059931FF76840
+/home/rj/dev/hansken/plugins/hansken-extraction-plugin-template-python-main/test_data/synthetic_public.pgp,synthetic_public.pgp,public_key,7707EC803353EFF39195A10E3E4567DD3586B656
+/home/rj/dev/hansken/plugins/hansken-extraction-plugin-template-python-main/test_data/ascii_public.asc,ascii_public.asc,public_key,855ED1230CC857A8B90D3E340C1848BBF44F1500

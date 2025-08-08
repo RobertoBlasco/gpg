@@ -1,0 +1,11 @@
+{
+  "trace" : {
+    "id" : "0",
+    "name" : "test-input-trace",
+    "path" : "/test-input-trace",
+    "file" : {
+      "extension" : "txt",
+      "name" : "log_3.txt"
+    }
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "scan_metadata": {
+    "timestamp": "2025-08-08T09:42:54.703775",
+    "version": "1.0.0",
+    "total_findings": 3
+  },
+  "summary": {
+    "total_files": 4,
+    "pgp_artifacts": 3,
+    "pgp_traces": 3,
+    "errors": 0,
+    "files_per_second": 494.74335188620904,
+    "significance_breakdown": {
+      "CR\u00cdTICA": 1,
+      "BAJA": 2
+    },
+    "file_type_breakdown": {
+      "secret_key": 1,
+      "public_key": 2
+    },
+    "algorithm_breakdown": {
+      "RSA": 2,
+      "UNKNOWN": 1
+    }
+  },
+  "findings": [
+    {
+      "timestamp": "2025-08-08T09:42:54.434738",
+      "file_path": "/home/rj/dev/hansken/plugins/hansken-extraction-plugin-template-python-main/test_data/synthetic_secret.pgp",
+      "file_name": "synthetic_secret.pgp",
+      "file_size": 36,
+      "file_type": "secret_key",
+      "subtype": "sec",
+      "fingerprint": "0DC6315913620B8DEC35CFB1353059931FF76840",
+      "significance": "CR\u00cdTICA",
+      "properties_count": 19,
+      "properties": {
+        "key_id": "1FF76840",
+        "long_key_id": "353059931FF76840",
+        "algorithm": "RSA",
+        "key_size": 1024,
+        "curve_name": null,
+        "is_primary": true,
+        "parent_fingerprint": null,
+        "creation_date": "1979-09-06 00:51:36",
+        "expiration_date": null,
+        "is_revoked": false,
+        "is_expired": false,
+        "is_valid": true,
+        "can_sign": true,
+        "can_certify": true,
+        "can_encrypt": true,
+        "can_authenticate": false,
+        "capabilities": [
+          "S",
+          "C",
+          "E"
+        ],
+        "user_id": null,
+        "forensic_significance": "CR\u00cdTICA"
+      }
+    },
+    {
+      "timestamp": "2025-08-08T09:42:54.435319",
+      "file_path": "/home/rj/dev/hansken/plugins/hansken-extraction-plugin-template-python-main/test_data/synthetic_public.pgp",
+      "file_name": "synthetic_public.pgp",
+      "file_size": 34,
+      "file_type": "public_key",
+      "subtype": "pub",
+      "fingerprint": "7707EC803353EFF39195A10E3E4567DD3586B656",
+      "significance": "BAJA",
+      "properties_count": 19,
+      "properties": {
+        "key_id": "3586B656",
+        "long_key_id": "3E4567DD3586B656",
+        "algorithm": "RSA",
+        "key_size": 1024,
+        "curve_name": null,
+        "is_primary": true,
+        "parent_fingerprint": null,
+        "creation_date": "1979-09-06 00:51:36",
+        "expiration_date": null,
+        "is_revoked": false,
+        "is_expired": false,
+        "is_valid": true,
+        "can_sign": false,
+        "can_certify": false,
+        "can_encrypt": true,
+        "can_authenticate": false,
+        "capabilities": [
+          "E"
+        ],
+        "user_id": null,
+        "forensic_significance": "MEDIA"
+      }
+    },
+    {
+      "timestamp": "2025-08-08T09:42:54.438452",
+      "file_path": "/home/rj/dev/hansken/plugins/hansken-extraction-plugin-template-python-main/test_data/ascii_public.asc",
+      "file_name": "ascii_public.asc",
+      "file_size": 171,
+      "file_type": "public_key",
+      "subtype": "pub",
+      "fingerprint": "855ED1230CC857A8B90D3E340C1848BBF44F1500",
+      "significance": "BAJA",
+      "properties_count": 19,
+      "properties": {
+        "key_id": "F44F1500",
+        "long_key_id": "0C1848BBF44F1500",
+        "algorithm": "UNKNOWN",
+        "key_size": null,
+        "curve_name": null,
+        "is_primary": true,
+        "parent_fingerprint": null,
+        "creation_date": null,
+        "expiration_date": null,
+        "is_revoked": false,
+        "is_expired": false,
+        "is_valid": true,
+        "can_sign": false,
+        "can_certify": false,
+        "can_encrypt": true,
+        "can_authenticate": false,
+        "capabilities": [
+          "E"
+        ],
+        "user_id": null,
+        "forensic_significance": "MEDIA"
+      }
+    }
+  ]
+}
